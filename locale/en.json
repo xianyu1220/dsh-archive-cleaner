@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Archive cleaner",
+    "description": "Lists archived sessions and permanently deletes their logs, projection cache, workspace accounting and archive marker.",
+    "detail": "docs/DETAIL.md"
+  }
+}

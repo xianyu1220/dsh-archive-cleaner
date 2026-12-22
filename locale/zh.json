@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "归档清理",
+    "description": "列出已归档会话，并永久删除它们的会话日志、投影缓存、工作区记账与归档标记。",
+    "detail": "docs/DETAIL.md"
+  }
+}
