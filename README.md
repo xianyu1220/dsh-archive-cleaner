@@ -2,6 +2,22 @@
 
 DSH 内置的「归档」只是把会话从侧边栏隐藏：会话日志、投影缓存、工作区记账与归档标记都还留在磁盘上，而且侧栏没有删除入口。本插件在 **设置 → 归档清理** 里补一页，列出全部归档会话并支持永久删除。
 
+> DeepSeek Harness 社区插件 · [github.com/xianyu1220/dsh-archive-cleaner](https://github.com/xianyu1220/dsh-archive-cleaner)
+
+## 安装
+
+```shell
+dsh plugin --profile desktop add github:xianyu1220/dsh-archive-cleaner
+```
+
+或在 **设置 → 插件 → 添加插件** 里填仓库地址：
+
+```
+https://github.com/xianyu1220/dsh-archive-cleaner
+```
+
+装好后刷新页面；首次安装 Host 半若没有生效，重启一次 DSH。
+
 ## 功能
 
 - 按工作区分组列出全部归档会话：标题、体积、最后活动时间、日志是否还在。
